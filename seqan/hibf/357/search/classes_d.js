@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['nano_0',['nano',['https://en.cppreference.com/w/cpp/numeric/ratio/ratio.html',0,'std']]],
+  ['nanoseconds_1',['nanoseconds',['https://en.cppreference.com/w/cpp/chrono/duration.html',0,'std::chrono']]],
+  ['negate_2',['negate',['https://en.cppreference.com/w/cpp/utility/functional/negate.html',0,'std']]],
+  ['negation_3',['negation',['https://en.cppreference.com/w/cpp/experimental/negation.html',0,'std::experimental::negation'],['https://en.cppreference.com/w/cpp/types/negation.html',0,'std::negation']]],
+  ['negative_5fbinomial_5fdistribution_4',['negative_binomial_distribution',['https://en.cppreference.com/w/cpp/numeric/random/negative_binomial_distribution.html',0,'std']]],
+  ['neighbor_5',['neighbor',['../structseqan_1_1hibf_1_1sketch_1_1toolbox_1_1neighbor.html',1,'seqan::hibf::sketch::toolbox']]],
+  ['nested_5fexception_6',['nested_exception',['https://en.cppreference.com/w/cpp/error/nested_exception.html',0,'std']]],
+  ['new_5fhandler_7',['new_handler',['https://en.cppreference.com/w/cpp/memory/new/new_handler.html',0,'std']]],
+  ['node_8',['node',['../structseqan_1_1hibf_1_1layout_1_1graph_1_1node.html',1,'seqan::hibf::layout::graph']]],
+  ['nonesuch_9',['nonesuch',['https://en.cppreference.com/w/cpp/experimental/nonesuch.html',0,'std::experimental']]],
+  ['nonexistent_5flocal_5ftime_10',['nonexistent_local_time',['https://en.cppreference.com/w/cpp/chrono/nonexistent_local_time.html',0,'std::chrono']]],
+  ['noop_5fcoroutine_5fhandle_11',['noop_coroutine_handle',['https://en.cppreference.com/w/cpp/coroutine/coroutine_handle.html',0,'std']]],
+  ['noop_5fcoroutine_5fpromise_12',['noop_coroutine_promise',['https://en.cppreference.com/w/cpp/coroutine/noop_coroutine_promise.html',0,'std']]],
+  ['normal_5fdistribution_13',['normal_distribution',['https://en.cppreference.com/w/cpp/numeric/random/normal_distribution.html',0,'std']]],
+  ['nostopstate_5ft_14',['nostopstate_t',['https://en.cppreference.com/w/cpp/thread/stop_source/nostopstate_t.html',0,'std']]],
+  ['not_5fequal_5fto_15',['not_equal_to',['https://en.cppreference.com/w/cpp/utility/functional/not_equal_to.html',0,'std::not_equal_to'],['https://en.cppreference.com/w/cpp/utility/functional/ranges/not_equal_to.html',0,'std::ranges::not_equal_to']]],
+  ['nothrow_5ft_16',['nothrow_t',['https://en.cppreference.com/w/cpp/memory/new/nothrow_t.html',0,'std']]],
+  ['nullopt_5ft_17',['nullopt_t',['https://en.cppreference.com/w/cpp/experimental/optional/nullopt_t.html',0,'std::experimental::nullopt_t'],['https://en.cppreference.com/w/cpp/utility/optional/nullopt_t.html',0,'std::nullopt_t']]],
+  ['nullptr_5ft_18',['nullptr_t',['https://en.cppreference.com/w/cpp/types/nullptr_t.html',0,'std']]],
+  ['num_5fget_19',['num_get',['https://en.cppreference.com/w/cpp/locale/num_get.html',0,'std']]],
+  ['num_5fput_20',['num_put',['https://en.cppreference.com/w/cpp/locale/num_put.html',0,'std']]],
+  ['numeric_5flimits_21',['numeric_limits',['https://en.cppreference.com/w/cpp/types/numeric_limits.html',0,'std']]],
+  ['numpunct_22',['numpunct',['https://en.cppreference.com/w/cpp/locale/numpunct.html',0,'std']]],
+  ['numpunct_5fbyname_23',['numpunct_byname',['https://en.cppreference.com/w/cpp/locale/numpunct_byname.html',0,'std']]]
+];
