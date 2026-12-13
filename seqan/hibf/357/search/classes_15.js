@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['va_5flist_0',['va_list',['https://en.cppreference.com/w/cpp/utility/variadic/va_list.html',0,'']]],
+  ['valarray_1',['valarray',['https://en.cppreference.com/w/cpp/numeric/valarray.html',0,'std']]],
+  ['value_5fcompare_2',['value_compare',['https://en.cppreference.com/w/cpp/container/map/value_compare.html',0,'std::map::value_compare'],['https://en.cppreference.com/w/cpp/container/multimap/value_compare.html',0,'std::multimap::value_compare'],['https://en.cppreference.com/w/cpp/container/map/value_compare.html',0,'std::pmr::map::value_compare'],['https://en.cppreference.com/w/cpp/container/multimap/value_compare.html',0,'std::pmr::multimap::value_compare']]],
+  ['variant_3',['variant',['https://en.cppreference.com/w/cpp/utility/variant.html',0,'std']]],
+  ['variant_5falternative_4',['variant_alternative',['https://en.cppreference.com/w/cpp/utility/variant/variant_alternative.html',0,'std']]],
+  ['variant_5falternative_5ft_5',['variant_alternative_t',['https://en.cppreference.com/w/cpp/utility/variant/variant_alternative.html',0,'std']]],
+  ['variant_5fsize_6',['variant_size',['https://en.cppreference.com/w/cpp/utility/variant/variant_size.html',0,'std']]],
+  ['vector_7',['vector',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std::pmr::vector'],['https://en.cppreference.com/w/cpp/container/vector.html',0,'std::vector']]],
+  ['vector_3c_20double_20_3e_8',['vector&lt; double &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3ahierarchical_5finterleaved_5fbloom_5ffilter_3a_3aprevious_5fibf_5fid_5fpair_20_3e_9',['vector&lt; seqan::hibf::hierarchical_interleaved_bloom_filter::previous_ibf_id_pair &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3ainterleaved_5fbloom_5ffilter_20_3e_10',['vector&lt; seqan::hibf::interleaved_bloom_filter &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3alayout_3a_3agraph_3a_3anode_20_3e_11',['vector&lt; seqan::hibf::layout::graph::node &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3alayout_3a_3alayout_3a_3amax_5fbin_20_3e_12',['vector&lt; seqan::hibf::layout::layout::max_bin &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3alayout_3a_3alayout_3a_3auser_5fbin_20_3e_13',['vector&lt; seqan::hibf::layout::layout::user_bin &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3asketch_3a_3ahyperloglog_20_3e_14',['vector&lt; seqan::hibf::sketch::hyperloglog &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20seqan_3a_3ahibf_3a_3asketch_3a_3aminhashes_3a_3aminhash_5fsketch_20_3e_15',['vector&lt; seqan::hibf::sketch::minhashes::minhash_sketch &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20size_5ft_20_3e_16',['vector&lt; size_t &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20std_3a_3avector_3c_20uint64_5ft_20_3e_20_3e_17',['vector&lt; std::vector&lt; uint64_t &gt; &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20uint64_5ft_20_3e_18',['vector&lt; uint64_t &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20uint64_5ft_2c_20std_3a_3aallocator_5ftraits_3c_20seqan_3a_3ahibf_3a_3acontrib_3a_3aaligned_5fallocator_3c_20bool_2c_2064u_20_3e_20_3e_3a_3atemplate_20rebind_5falloc_3c_20uint64_5ft_20_3e_20_3e_19',['vector&lt; uint64_t, std::allocator_traits&lt; seqan::hibf::contrib::aligned_allocator&lt; bool, 64u &gt; &gt;::template rebind_alloc&lt; uint64_t &gt; &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20uint8_5ft_2c_20seqan_3a_3ahibf_3a_3acontrib_3a_3aaligned_5fallocator_3c_20uint8_5ft_2c_2032u_20_3e_20_3e_20',['vector&lt; uint8_t, seqan::hibf::contrib::aligned_allocator&lt; uint8_t, 32u &gt; &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['vector_3c_20value_5ft_2c_20seqan_3a_3ahibf_3a_3acontrib_3a_3aaligned_5fallocator_3c_20value_5ft_2c_2064u_20_3e_20_3e_21',['vector&lt; value_t, seqan::hibf::contrib::aligned_allocator&lt; value_t, 64u &gt; &gt;',['https://en.cppreference.com/w/cpp/container/vector.html',0,'std']]],
+  ['void_5ft_22',['void_t',['https://en.cppreference.com/w/cpp/experimental/void_t.html',0,'std::experimental::void_t'],['https://en.cppreference.com/w/cpp/types/void_t.html',0,'std::void_t']]]
+];
