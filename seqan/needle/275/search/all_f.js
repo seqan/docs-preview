@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['s_0',['s',['../structminimiser__arguments.html#a29049ee2106f7534639dd81349aa2d25',1,'minimiser_arguments']]],
+  ['samples_1',['samples',['../structminimiser__file__input__arguments.html#a67e27f96e5a11a73954206ef5f0a668a',1,'minimiser_file_input_arguments']]],
+  ['samplewise_2',['samplewise',['../structestimate__ibf__arguments.html#adba1f6609ac2dad697b99bfc5da693ba',1,'estimate_ibf_arguments']]],
+  ['se_3',['se',['../needle_8cpp.html#aea36dcc88240b6c692fabccac32c1c2a',1,'needle.cpp']]],
+  ['search_5ffile_4',['search_file',['../structestimate__arguments.html#acdb7b9eb9b865a31745fa6232ba37f04',1,'estimate_arguments']]],
+  ['sequence_5falphabet_5',['sequence_alphabet',['../structdna4__traits.html#a90e3223c2903969c2571369de6c8c492',1,'dna4_traits']]],
+  ['sequence_5ffile_5ft_6',['sequence_file_t',['../shared_8hpp.html#a5818ce20966f088c68033c53511bd4a3',1,'shared.hpp']]],
+  ['sequence_5ffile_5fwith_5fid_5ft_7',['sequence_file_with_id_t',['../shared_8hpp.html#a695778572a38f4239c96b16cff236570',1,'shared.hpp']]],
+  ['serialize_8',['serialize',['../structestimate__ibf__arguments.html#a2f26d88434e376ecb9e8369995393f39',1,'estimate_ibf_arguments']]],
+  ['shape_9',['shape',['../needle_8cpp.html#a879f6a60485e487233464281e829a2f4',1,'shape():&#160;needle.cpp'],['../structminimiser__arguments.html#ac7c960662296951ac1089b1035a02a5f',1,'minimiser_arguments::shape()']]],
+  ['shared_2ehpp_10',['shared.hpp',['../shared_8hpp.html',1,'']]],
+  ['store_5fargs_11',['store_args',['../shared_8hpp.html#a00b164802285e82fbd16dec05fc9010f',1,'shared.hpp']]],
+  ['store_5fibf_12',['store_ibf',['../shared_8hpp.html#aa809982c279847f5715fb2e39410c6e0',1,'shared.hpp']]],
+  ['stored_13',['stored',['../namespacefilenames.html#aa35bc17aa3eec65fd87b4d5d01064753',1,'filenames']]],
+  ['stored_5ffiles_5fname_14',['stored_files_name',['../namespacefilenames.html#a5c4ac35ed67ffc4f433f56e2fb27688d',1,'filenames']]],
+  ['stream_2ecpp_15',['stream.cpp',['../stream_8cpp.html',1,'']]],
+  ['stream_2ehpp_16',['stream.hpp',['../stream_8hpp.html',1,'']]]
+];

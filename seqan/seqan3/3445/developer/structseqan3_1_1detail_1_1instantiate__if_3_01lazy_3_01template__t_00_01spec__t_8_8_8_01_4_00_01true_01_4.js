@@ -1,0 +1,4 @@
+var structseqan3_1_1detail_1_1instantiate__if_3_01lazy_3_01template__t_00_01spec__t_8_8_8_01_4_00_01true_01_4 =
+[
+    [ "type", "structseqan3_1_1detail_1_1instantiate__if_3_01lazy_3_01template__t_00_01spec__t_8_8_8_01_4_00_01true_01_4.html#a3ddb4f005d12fbd5c89970637f1b255c", null ]
+];

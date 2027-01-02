@@ -1,0 +1,15 @@
+var searchData=
+[
+  ['n_0',['N',['../structseqan3_1_1detail_1_1edit__distance__trace__matrix__full_1_1trace__path__iterator.html#a5421be76387bec429a6463ce2243b8a6',1,'seqan3::detail::edit_distance_trace_matrix_full::trace_path_iterator']]],
+  ['n_5fcigar_5fop_1',['n_cigar_op',['../structseqan3_1_1format__bam_1_1alignment__record__core.html#a08da30a61b053db24ad667d4baeb7d16',1,'seqan3::format_bam::alignment_record_core']]],
+  ['name_2',['name',['../classseqan3_1_1detail_1_1version__checker.html#a92c48e7caa37c448708248644f5f59a3',1,'seqan3::detail::version_checker::name'],['../structseqan3_1_1sam__file__program__info__t.html#a80fe188fca218cdc6c43856b3d18cd01',1,'seqan3::sam_file_program_info_t::name']]],
+  ['negation_5fv_3',['negation_v',['https://en.cppreference.com/w/cpp/types/negation.html',0,'std']]],
+  ['next_5fpos_4',['next_pos',['../structseqan3_1_1format__bam_1_1alignment__record__core.html#ae67a84dde14206c017c67c7a0ab54ae9',1,'seqan3::format_bam::alignment_record_core']]],
+  ['next_5frefid_5',['next_refID',['../structseqan3_1_1format__bam_1_1alignment__record__core.html#a13bb72e5677fed1e1c387696514e4345',1,'seqan3::format_bam::alignment_record_core']]],
+  ['node_6',['node',['../classseqan3_1_1fm__index__cursor.html#aa7e68c8f15473e3a2a99db386062c4b1',1,'seqan3::fm_index_cursor']]],
+  ['npos_7',['npos',['../structseqan3_1_1fields.html#a9ba0a30f277d6b59b29980383db49e33',1,'seqan3::fields']]],
+  ['num_5fcols_8',['num_cols',['../structseqan3_1_1detail_1_1alignment__score__matrix__one__column__base.html#af728d153736167fc5308e42d29615c51',1,'seqan3::detail::alignment_score_matrix_one_column_base::num_cols'],['../structseqan3_1_1detail_1_1alignment__trace__matrix__base.html#a8ff9c3c0a6a22707fd0450a9df51fb2d',1,'seqan3::detail::alignment_trace_matrix_base::num_cols'],['../classseqan3_1_1detail_1_1alignment__score__matrix__one__column.html#af728d153736167fc5308e42d29615c51',1,'seqan3::detail::alignment_score_matrix_one_column::num_cols'],['../classseqan3_1_1detail_1_1alignment__score__matrix__one__column__banded.html#af728d153736167fc5308e42d29615c51',1,'seqan3::detail::alignment_score_matrix_one_column_banded::num_cols']]],
+  ['num_5frows_9',['num_rows',['../structseqan3_1_1detail_1_1alignment__score__matrix__one__column__base.html#ab0e0b5450ec579f3d62f830d3baf0114',1,'seqan3::detail::alignment_score_matrix_one_column_base::num_rows'],['../structseqan3_1_1detail_1_1alignment__trace__matrix__base.html#a3a9e52e200a94f9e759390e082aa4f99',1,'seqan3::detail::alignment_trace_matrix_base::num_rows'],['../classseqan3_1_1detail_1_1alignment__score__matrix__one__column__banded.html#ab0e0b5450ec579f3d62f830d3baf0114',1,'seqan3::detail::alignment_score_matrix_one_column_banded::num_rows']]],
+  ['num_5fwaiting_10',['num_waiting',['../classseqan3_1_1detail_1_1latch.html#ab3fda822c8308914bbdcc4cacd953ab1',1,'seqan3::detail::latch']]],
+  ['number_5fof_5fcolumns_11',['number_of_columns',['../classseqan3_1_1detail_1_1score__matrix__single__column.html#a120e5fcaba5d828e21eccc3af7683979',1,'seqan3::detail::score_matrix_single_column']]]
+];

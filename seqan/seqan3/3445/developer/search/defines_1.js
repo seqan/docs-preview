@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['seqan3_5fdeprecated_5f340_0',['SEQAN3_DEPRECATED_340',['../platform_8hpp.html#ab5b437a69b337da1eb698d99ad909631',1,'platform.hpp']]],
+  ['seqan3_5fdisable_5fcompiler_5fcheck_1',['SEQAN3_DISABLE_COMPILER_CHECK',['../platform_8hpp.html#a6b571a01b3a0c370719319c984276d94',1,'platform.hpp']]],
+  ['seqan3_5fdisable_5flegacy_5fstd_5fdiagnostic_2',['SEQAN3_DISABLE_LEGACY_STD_DIAGNOSTIC',['../platform_8hpp.html#a45ca25f23bacc62659adf47c40ba89ee',1,'platform.hpp']]],
+  ['seqan3_5fpragma_3',['SEQAN3_PRAGMA',['../platform_8hpp.html#a5b83ba82e77bba031ec9c0c779d5df64',1,'platform.hpp']]],
+  ['seqan3_5frelease_5fcandidate_4',['SEQAN3_RELEASE_CANDIDATE',['../version_8hpp.html#abc69007150e86d5d98ed08b9b9bfaebc',1,'version.hpp']]],
+  ['seqan3_5frelease_5fcandidate_5fhelper_5',['SEQAN3_RELEASE_CANDIDATE_HELPER',['../version_8hpp.html#a3da82f9dbe647d3a0d335df04125f987',1,'version.hpp']]],
+  ['seqan3_5fversion_6',['SEQAN3_VERSION',['../version_8hpp.html#adaca3437425a344c7415d3833ab1a21d',1,'version.hpp']]],
+  ['seqan3_5fversion_5fcstring_7',['SEQAN3_VERSION_CSTRING',['../version_8hpp.html#af324f9e13d2d55b86409df03de74c313',1,'version.hpp']]],
+  ['seqan3_5fversion_5fcstring_5fhelper_5ffunc_8',['SEQAN3_VERSION_CSTRING_HELPER_FUNC',['../version_8hpp.html#a1ffd3177383086dfceb841580ea5a0d9',1,'version.hpp']]],
+  ['seqan3_5fversion_5fcstring_5fhelper_5fstr_9',['SEQAN3_VERSION_CSTRING_HELPER_STR',['../version_8hpp.html#a2f6ceb6fe2414125455c5b4e03d83bf7',1,'version.hpp']]],
+  ['seqan3_5fversion_5fmajor_10',['SEQAN3_VERSION_MAJOR',['../version_8hpp.html#a0541e6e5188efbcec011736902882534',1,'version.hpp']]],
+  ['seqan3_5fversion_5fminor_11',['SEQAN3_VERSION_MINOR',['../version_8hpp.html#ac88e1fdf9782c2def6f9887344189b63',1,'version.hpp']]],
+  ['seqan3_5fversion_5fpatch_12',['SEQAN3_VERSION_PATCH',['../version_8hpp.html#a2d92d93c5cf36ea85713d0685c3f9c03',1,'version.hpp']]],
+  ['seqan3_5fworkaround_5fgcc_5fbogus_5fmemcpy_13',['SEQAN3_WORKAROUND_GCC_BOGUS_MEMCPY',['../platform_8hpp.html#aa7087d1d2e8a2ce137ed082afe8848cf',1,'platform.hpp']]],
+  ['seqan3_5fworkaround_5fgcc_5fbogus_5fmemcpy_5fstart_14',['SEQAN3_WORKAROUND_GCC_BOGUS_MEMCPY_START',['../platform_8hpp.html#a683616107ac35a7f1ea010f3d60406ab',1,'platform.hpp']]],
+  ['seqan3_5fworkaround_5fgcc_5fbogus_5fmemcpy_5fstop_15',['SEQAN3_WORKAROUND_GCC_BOGUS_MEMCPY_STOP',['../platform_8hpp.html#a8f1def8b68fdaf9e66aa36d5a2234a66',1,'platform.hpp']]],
+  ['seqan3_5fworkaround_5fgcc_5fno_5fcxx11_5fabi_16',['SEQAN3_WORKAROUND_GCC_NO_CXX11_ABI',['../platform_8hpp.html#a372f684e5645aeb4e9e998184c473ffd',1,'platform.hpp']]],
+  ['seqan3_5fworkaround_5fliteral_17',['SEQAN3_WORKAROUND_LITERAL',['../platform_8hpp.html#a2b64eb1335f25677de9f742638faa766',1,'platform.hpp']]],
+  ['seqan3_5fworkaround_5fview_5fperformance_18',['SEQAN3_WORKAROUND_VIEW_PERFORMANCE',['../platform_8hpp.html#ab6e277bf3bd2274093c56ad420caaf9f',1,'platform.hpp']]]
+];

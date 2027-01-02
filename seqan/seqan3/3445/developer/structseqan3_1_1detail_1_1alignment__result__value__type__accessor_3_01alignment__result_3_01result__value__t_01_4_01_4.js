@@ -1,0 +1,4 @@
+var structseqan3_1_1detail_1_1alignment__result__value__type__accessor_3_01alignment__result_3_01result__value__t_01_4_01_4 =
+[
+    [ "type", "structseqan3_1_1detail_1_1alignment__result__value__type__accessor_3_01alignment__result_3_01result__value__t_01_4_01_4.html#af40d0658d2a037e03310ff27926eb9e9", null ]
+];

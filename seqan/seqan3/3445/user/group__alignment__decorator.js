@@ -1,0 +1,36 @@
+var group__alignment__decorator =
+[
+    [ "seqan3::gap_decorator< inner_type >", "classseqan3_1_1gap__decorator.html", [
+      [ "const_reference", "classseqan3_1_1gap__decorator.html#a9ed73814c0e7eb8a1854a6cdd704b8ef", null ],
+      [ "difference_type", "classseqan3_1_1gap__decorator.html#a2f31719ad5852f0d148923dfc14596ed", null ],
+      [ "reference", "classseqan3_1_1gap__decorator.html#abde4ff4f7b4911d9ef5a9b729bb471bc", null ],
+      [ "size_type", "classseqan3_1_1gap__decorator.html#ae424e2166919d51dd14f778f89f80135", null ],
+      [ "unaligned_sequence_type", "classseqan3_1_1gap__decorator.html#a441d8562fac08376653af3325c4326f8", null ],
+      [ "value_type", "classseqan3_1_1gap__decorator.html#aa98c530f0d05e20742d09099f8d2f2d2", null ],
+      [ "gap_decorator", "classseqan3_1_1gap__decorator.html#ad58515120710d5c2eca0866267779918", null ],
+      [ "gap_decorator", "classseqan3_1_1gap__decorator.html#a92939d20666cf63fcef014dfd156cef4", null ],
+      [ "gap_decorator", "classseqan3_1_1gap__decorator.html#a239921fff9d01bf0ca1729fd3ec6f2c2", null ],
+      [ "~gap_decorator", "classseqan3_1_1gap__decorator.html#a8c7c4bb33bbdd3261d04d1b487884db0", null ],
+      [ "gap_decorator", "classseqan3_1_1gap__decorator.html#a568deb8610b8d0d02c82d2f2dc5c16c8", null ],
+      [ "at", "classseqan3_1_1gap__decorator.html#a09d8c6b3222bbdd003a729f8ad00ca7d", null ],
+      [ "at", "classseqan3_1_1gap__decorator.html#a2cda64602cce0f2f1cdcba04da6e0681", null ],
+      [ "begin", "classseqan3_1_1gap__decorator.html#a5d69369fe2e267fa8847936a64f6ae5f", null ],
+      [ "cbegin", "classseqan3_1_1gap__decorator.html#afe9c65a6efd9a2450062338b77e2b0a5", null ],
+      [ "cend", "classseqan3_1_1gap__decorator.html#a340cb8713ffb2ddfe6df425693da3558", null ],
+      [ "end", "classseqan3_1_1gap__decorator.html#a373d6b8477846fd1489d856ff60cd214", null ],
+      [ "erase_gap", "classseqan3_1_1gap__decorator.html#a90391917e7767888018293fa7d4a9e95", null ],
+      [ "erase_gap", "classseqan3_1_1gap__decorator.html#a46f6d5c6c9521e053230a668e963875d", null ],
+      [ "insert_gap", "classseqan3_1_1gap__decorator.html#a89b8a6ef7be4a749ef478fac14f7d94b", null ],
+      [ "operator=", "classseqan3_1_1gap__decorator.html#aa88cc9ac2d5cbcc1838a637427bcaccf", null ],
+      [ "operator=", "classseqan3_1_1gap__decorator.html#a1a1160e199924d9b922733ac0aeb1f23", null ],
+      [ "operator[]", "classseqan3_1_1gap__decorator.html#a46503857d2a65e2978519d56851cd5c0", null ],
+      [ "size", "classseqan3_1_1gap__decorator.html#a9ca98c1dc9ebcb2f080ec83e2d44a7ce", null ],
+      [ "assign_unaligned", "classseqan3_1_1gap__decorator.html#a107da1eec33207072b5df3da15fa9dae", null ],
+      [ "operator!=", "classseqan3_1_1gap__decorator.html#a46e8f4a4c4efa9f0a177ac94a6c19a8e", null ],
+      [ "operator<", "classseqan3_1_1gap__decorator.html#adccf6b817b75c2b996d7afdacfb66e92", null ],
+      [ "operator<=", "classseqan3_1_1gap__decorator.html#a9b1735dd6eae22045e3e4fa772f61b3e", null ],
+      [ "operator==", "classseqan3_1_1gap__decorator.html#a0c5af9cac217888f3de155a946b7fd9f", null ],
+      [ "operator>", "classseqan3_1_1gap__decorator.html#ab056dbea1712f2642a4068875a64d217", null ],
+      [ "operator>=", "classseqan3_1_1gap__decorator.html#ab242a78157f09c9d483f9f9b5e2adebc", null ]
+    ] ]
+];

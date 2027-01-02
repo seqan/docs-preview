@@ -1,0 +1,13 @@
+var searchData=
+[
+  ['check_5ffilenames_0',['check_filenames',['../namespacechopper_1_1sketch.html#a6f0dbfc3b563cc2e9f5794038e888b9c',1,'chopper::sketch::check_filenames(std::vector&lt; std::string &gt; const &amp;filenames, configuration &amp;config)'],['../namespacechopper_1_1sketch.html#a9a438564f8b2f64df1e37f14de0774fe',1,'chopper::sketch::check_filenames(std::vector&lt; std::vector&lt; std::string &gt; &gt; const &amp;filenames, configuration &amp;config)']]],
+  ['chopper_5flayout_1',['chopper_layout',['../namespacechopper.html#a3c307b7c26f96c1cb8f8a76825dff6a9',1,'chopper']]],
+  ['cluster_2',['Cluster',['../structchopper_1_1layout_1_1_cluster.html#a44fbd0075a9309d0f9f45fb8376e7360',1,'chopper::layout::Cluster::Cluster()=default'],['../structchopper_1_1layout_1_1_cluster.html#a8013634a4fe6b151e949ee27598341b6',1,'chopper::layout::Cluster::Cluster(Cluster const &amp;)=default'],['../structchopper_1_1layout_1_1_cluster.html#a4dfb58e0cad5ec137e1ce732d0bea3cc',1,'chopper::layout::Cluster::Cluster(Cluster &amp;&amp;)=default'],['../structchopper_1_1layout_1_1_cluster.html#af9704ce7aed4acfd9ba7d73442d5e5c9',1,'chopper::layout::Cluster::Cluster(size_t const id, size_t const user_bins_id)'],['../structchopper_1_1layout_1_1_cluster.html#a7078abd7a02dae37c7437a594d319c18',1,'chopper::layout::Cluster::Cluster(size_t const id)']]],
+  ['collect_5fbins_3',['collect_bins',['../classchopper_1_1layout_1_1hibf__statistics.html#ad0bc9b2b3fa9a01d7cc29e3e443ba681',1,'chopper::layout::hibf_statistics']]],
+  ['compute_5fcardinalities_4',['compute_cardinalities',['../classchopper_1_1layout_1_1hibf__statistics.html#a3e3537748fa324d5c73f4dd480d8fcbf',1,'chopper::layout::hibf_statistics']]],
+  ['compute_5fibf_5fsize_5',['compute_ibf_size',['../compute__ibf__size_8hpp.html#a38fdb8a2dc99283351d05b5dacaa3273',1,'compute_ibf_size.hpp']]],
+  ['compute_5fkmers_6',['compute_kmers',['../sizes_8cpp.html#a3b9aa3a27d7948241f572ae600698ec2',1,'sizes.cpp']]],
+  ['compute_5ftotal_5fquery_5fcost_7',['compute_total_query_cost',['../classchopper_1_1layout_1_1hibf__statistics.html#a432f1a562d36613144c4929b31149db7',1,'chopper::layout::hibf_statistics']]],
+  ['contained_5fuser_5fbins_8',['contained_user_bins',['../structchopper_1_1layout_1_1_cluster.html#a6b919f0c38438910ef8fd0cdf58fa63c',1,'chopper::layout::Cluster::contained_user_bins()'],['../structchopper_1_1layout_1_1_multi_cluster.html#a5043747628b2ab4167cc5836a047d9d1',1,'chopper::layout::MultiCluster::contained_user_bins()']]],
+  ['contains_9',['contains',['../classchopper_1_1layout_1_1ibf__query__cost.html#a27021c5c0c3926aead24a1f854cec7e1',1,'chopper::layout::ibf_query_cost']]]
+];

@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['std_0',['std',['https://en.cppreference.com/w/namespacestd.html',0,'']]],
+  ['std_3a_3achrono_1',['chrono',['https://en.cppreference.com/w/namespacestd_1_1chrono.html',0,'std']]],
+  ['std_3a_3aexecution_2',['execution',['https://en.cppreference.com/w/namespacestd_1_1execution.html',0,'std']]],
+  ['std_3a_3aexperimental_3',['experimental',['https://en.cppreference.com/w/namespacestd_1_1experimental.html',0,'std']]],
+  ['std_3a_3aexperimental_3a_3aerase_28std_4',['erase(std',['https://en.cppreference.com/w/namespacestd_1_1experimental_1_1erase_07std.html',0,'std::experimental']]],
+  ['std_3a_3aexperimental_3a_3aerase_5fif_28std_5',['erase_if(std',['https://en.cppreference.com/w/namespacestd_1_1experimental_1_1erase__if_07std.html',0,'std::experimental']]],
+  ['std_3a_3aexperimental_3a_3afilesystem_6',['filesystem',['https://en.cppreference.com/w/namespacestd_1_1experimental_1_1filesystem.html',0,'std::experimental']]],
+  ['std_3a_3aexperimental_3a_3aparallel_7',['parallel',['https://en.cppreference.com/w/namespacestd_1_1experimental_1_1parallel.html',0,'std::experimental']]],
+  ['std_3a_3aexperimental_3a_3apmr_8',['pmr',['https://en.cppreference.com/w/namespacestd_1_1experimental_1_1pmr.html',0,'std::experimental']]],
+  ['std_3a_3afilesystem_9',['filesystem',['https://en.cppreference.com/w/namespacestd_1_1filesystem.html',0,'std']]],
+  ['std_3a_3aliterals_10',['literals',['https://en.cppreference.com/w/namespacestd_1_1literals.html',0,'std']]],
+  ['std_3a_3aliterals_3a_3achrono_5fliterals_11',['chrono_literals',['https://en.cppreference.com/w/namespacestd_1_1literals_1_1chrono__literals.html',0,'std::literals']]],
+  ['std_3a_3aliterals_3a_3acomplex_5fliterals_12',['complex_literals',['https://en.cppreference.com/w/namespacestd_1_1literals_1_1complex__literals.html',0,'std::literals']]],
+  ['std_3a_3aliterals_3a_3astring_5fliterals_13',['string_literals',['https://en.cppreference.com/w/namespacestd_1_1literals_1_1string__literals.html',0,'std::literals']]],
+  ['std_3a_3aliterals_3a_3astring_5fview_5fliterals_14',['string_view_literals',['https://en.cppreference.com/w/namespacestd_1_1literals_1_1string__view__literals.html',0,'std::literals']]],
+  ['std_3a_3apmr_15',['pmr',['https://en.cppreference.com/w/namespacestd_1_1pmr.html',0,'std']]],
+  ['std_3a_3aranges_16',['ranges',['https://en.cppreference.com/w/namespacestd_1_1ranges.html',0,'std']]],
+  ['std_3a_3aregex_5fconstants_17',['regex_constants',['https://en.cppreference.com/w/namespacestd_1_1regex__constants.html',0,'std']]],
+  ['std_3a_3arel_5fops_18',['rel_ops',['https://en.cppreference.com/w/namespacestd_1_1rel__ops.html',0,'std']]],
+  ['std_3a_3athis_5fthread_19',['this_thread',['https://en.cppreference.com/w/namespacestd_1_1this__thread.html',0,'std']]]
+];

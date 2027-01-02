@@ -1,0 +1,26 @@
+var classseqan3_1_1detail_1_1fast__istreambuf__iterator =
+[
+    [ "difference_type", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a33dc9710d3143e74c1a753afd3b2da0e", null ],
+    [ "iterator_category", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a246b1a7b45512b1922af2b151b851fdd", null ],
+    [ "pointer", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#acbdff524f4298acf777f7b55d703d734", null ],
+    [ "reference", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#aa3dc81567fa094dff0f85d8191f6a64e", null ],
+    [ "value_type", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#aee640db64db4ce93aad3e295c4c01fea", null ],
+    [ "fast_istreambuf_iterator", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a8a40748c7edf8bc195d32ef682fa1627", null ],
+    [ "fast_istreambuf_iterator", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a23b958469550fec8210a9880e3cf0636", null ],
+    [ "fast_istreambuf_iterator", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a4f83762a584dd9a4e41fab7ace6bac99", null ],
+    [ "~fast_istreambuf_iterator", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ae73e583ef01189192b9a3eb2879598a0", null ],
+    [ "fast_istreambuf_iterator", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#aa662b5ece51c9b4a8453723fd5f00ed7", null ],
+    [ "cache_bytes", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#afdc07d4882daf5c995706c5e13485051", null ],
+    [ "cache_record_into", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ab94bb7e918eb46cf80dca12a2309ba2b", null ],
+    [ "operator*", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a4a87066bc07648a54623888814e3e257", null ],
+    [ "operator++", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a4626fedc9c1b93718337016e0071b251", null ],
+    [ "operator++", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a41505fc06a3b56524affb1934ad8507b", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a712928807c5335588bd001a119172f5d", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ad3e521572ee5cb60944de985b7009163", null ],
+    [ "operator!=", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#aaaa06198fa71e1ffcd22745cd57e853b", null ],
+    [ "operator!=", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#aa6b3bb223bdcbff2dde4a683d6d24402", null ],
+    [ "operator==", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ab20b85cae67a491bdbd052305648f272", null ],
+    [ "operator==", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ab2e080675fa72ca1076ead75fd443c8e", null ],
+    [ "overflow_buffer", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#a9438c0c6eb3c152d9b890da767c1aaa3", null ],
+    [ "stream_buf", "classseqan3_1_1detail_1_1fast__istreambuf__iterator.html#ac9d921f7e87f5f607be30c1c8085a99e", null ]
+];

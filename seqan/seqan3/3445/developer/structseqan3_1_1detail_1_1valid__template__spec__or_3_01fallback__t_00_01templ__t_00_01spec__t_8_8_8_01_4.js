@@ -1,0 +1,4 @@
+var structseqan3_1_1detail_1_1valid__template__spec__or_3_01fallback__t_00_01templ__t_00_01spec__t_8_8_8_01_4 =
+[
+    [ "type", "structseqan3_1_1detail_1_1valid__template__spec__or_3_01fallback__t_00_01templ__t_00_01spec__t_8_8_8_01_4.html#a4876b21fcc6802bfe5d1868475d6b49c", null ]
+];

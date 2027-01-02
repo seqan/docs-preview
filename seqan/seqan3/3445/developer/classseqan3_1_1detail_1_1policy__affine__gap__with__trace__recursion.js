@@ -1,0 +1,25 @@
+var classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion =
+[
+    [ "affine_cell_type", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#abbfa8a3bde62bc5ddeb06896c5911d37", null ],
+    [ "affine_score_tuple_t", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#ad445cf552d8253aa0f65e519d80022b6", null ],
+    [ "affine_trace_tuple_t", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a504b09feccf769d44a444c4640f674ee", null ],
+    [ "base_t", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#af28abbe50d7ac1474d1a4167434b7c24", null ],
+    [ "score_type", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a7adf095a7a3d95524625c521620dd88b", null ],
+    [ "trace_type", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a6eddb7570ba2eacb499212b03cb3e1e2", null ],
+    [ "traits_type", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#aeed639d8da18b3c9a364236301fbd1c4", null ],
+    [ "policy_affine_gap_with_trace_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#ad912fc865888926a4158d6e867cd48dc", null ],
+    [ "policy_affine_gap_with_trace_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a11ad6965fb0d0a66338efcd8abb5102e", null ],
+    [ "policy_affine_gap_with_trace_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a64702f60f145529ad37a6202f8147430", null ],
+    [ "~policy_affine_gap_with_trace_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a46fbe73030acb4af75a6f9afed1d45b3", null ],
+    [ "policy_affine_gap_with_trace_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a3c527c5d8a2af762a5668ddb2df02ee1", null ],
+    [ "compute_inner_cell", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#ac54fef0b29cdcd6279da20487309c0d7", null ],
+    [ "initialise_first_column_cell", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a6f807a8554fb6ae1a20fce83d05e2cb0", null ],
+    [ "initialise_first_row_cell", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#adb9525eeccaefd95ac0f2d7ba5ba97c6", null ],
+    [ "initialise_origin_cell", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a7c3f03666430594427261c73b3b9b1e8", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#ae7cae43ee8996d7ddc9ec8889460ff76", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a588e76123c6040d2f44fbccbb93e94b2", null ],
+    [ "first_column_is_free", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a962c942dda25974ea73830e8f29bf153", null ],
+    [ "first_row_is_free", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a5dea088f7c208fe61d8b0e685c920973", null ],
+    [ "gap_extension_score", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a772d90672dca2d38e36c8db62747c55e", null ],
+    [ "gap_open_score", "classseqan3_1_1detail_1_1policy__affine__gap__with__trace__recursion.html#a8298c69f2b0bd1ff514118fbd3fbae29", null ]
+];

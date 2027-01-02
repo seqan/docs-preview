@@ -1,0 +1,75 @@
+var group__alphabet =
+[
+    [ "Adaptation", "group__alphabet__adaptation.html", "group__alphabet__adaptation" ],
+    [ "Aminoacid", "group__alphabet__aminoacid.html", "group__alphabet__aminoacid" ],
+    [ "CIGAR", "group__alphabet__cigar.html", "group__alphabet__cigar" ],
+    [ "Composite", "group__alphabet__composite.html", "group__alphabet__composite" ],
+    [ "Container", "group__alphabet__container.html", "group__alphabet__container" ],
+    [ "Gap", "group__alphabet__gap.html", "group__alphabet__gap" ],
+    [ "Mask", "group__alphabet__mask.html", "group__alphabet__mask" ],
+    [ "Nucleotide", "group__alphabet__nucleotide.html", "group__alphabet__nucleotide" ],
+    [ "Quality", "group__alphabet__quality.html", "group__alphabet__quality" ],
+    [ "Range", "group__alphabet__range.html", "group__alphabet__range" ],
+    [ "Structure", "group__alphabet__structure.html", "group__alphabet__structure" ],
+    [ "Views", "group__alphabet__views.html", "group__alphabet__views" ],
+    [ "seqan3::custom::alphabet< t >", "structseqan3_1_1custom_1_1alphabet.html", null ],
+    [ "alphabet", "interfaceseqan3_1_1alphabet.html", null ],
+    [ "seqan3::alphabet_base< derived_type, size, char_t >", "classseqan3_1_1alphabet__base.html", [
+      [ "char_type", "classseqan3_1_1alphabet__base.html#ae7bb6e9a5cdabcc1799c290ebb179c75", null ],
+      [ "rank_type", "classseqan3_1_1alphabet__base.html#aa2cde16f10555111c36b428bda41bc68", null ],
+      [ "alphabet_base", "classseqan3_1_1alphabet__base.html#a6815f60d3085e43d86eb501f85dfd42e", null ],
+      [ "alphabet_base", "classseqan3_1_1alphabet__base.html#a58ac2cd33d1a6bcb221d7beeac5a0695", null ],
+      [ "alphabet_base", "classseqan3_1_1alphabet__base.html#a29da99cc6844874e29a09686638af31c", null ],
+      [ "~alphabet_base", "classseqan3_1_1alphabet__base.html#ab7d78d9edbd1c1420be50b99ee682f39", null ],
+      [ "assign_char", "classseqan3_1_1alphabet__base.html#a5786d43af6a2b8ae874625ed2683d0e0", null ],
+      [ "assign_rank", "classseqan3_1_1alphabet__base.html#af2ea0437dc91f986e5bf33d8d55db09f", null ],
+      [ "operator=", "classseqan3_1_1alphabet__base.html#aea736139c221c7194ba75d7e90b88ad9", null ],
+      [ "operator=", "classseqan3_1_1alphabet__base.html#a179f35b290f7f7885982ba712df77970", null ],
+      [ "to_char", "classseqan3_1_1alphabet__base.html#ab9cff41aea08e5a92f7394baa2cd1034", null ],
+      [ "to_rank", "classseqan3_1_1alphabet__base.html#a7782015eccb4ab376b421e45fbbde54b", null ],
+      [ "operator!=", "classseqan3_1_1alphabet__base.html#ab908acbb1e30d53a9b1d4a88e7968843", null ],
+      [ "operator<", "classseqan3_1_1alphabet__base.html#a04e95ca3073e4f747b6c9e605cec2c0e", null ],
+      [ "operator<=", "classseqan3_1_1alphabet__base.html#ab3fdc0cc634b764b471d60a032776c07", null ],
+      [ "operator==", "classseqan3_1_1alphabet__base.html#a449aa8d5a364e784bd54c9c20d1d8659", null ],
+      [ "operator>", "classseqan3_1_1alphabet__base.html#a9d26f1c94f2e44e2386a0d5721187971", null ],
+      [ "operator>=", "classseqan3_1_1alphabet__base.html#a867b7c612fc7323bdbaf1b804b8dc167", null ]
+    ] ],
+    [ "seqan3::alphabet_printer< alphabet_t >", "structseqan3_1_1alphabet__printer_3_01alphabet__t_01_4.html", [
+      [ "operator()", "structseqan3_1_1alphabet__printer_3_01alphabet__t_01_4.html#a02a651574a95be380ea760ad11acfc30", null ]
+    ] ],
+    [ "seqan3::alphabet_proxy< derived_type, alphabet_type >", "classseqan3_1_1alphabet__proxy.html", [
+      [ "assign_char", "classseqan3_1_1alphabet__proxy.html#a32c243090e2146cfaa17e9bf05c98390", null ],
+      [ "assign_phred", "classseqan3_1_1alphabet__proxy.html#a62330e2c6ff028bd0e82bb0f250e5219", null ],
+      [ "assign_rank", "classseqan3_1_1alphabet__proxy.html#a3615e76b76d9a7dfd7d44d51dbc8b56d", null ],
+      [ "complement", "classseqan3_1_1alphabet__proxy.html#ab8ad4a3e3d2e4b21065d769489a2066e", null ],
+      [ "operator alphabet_type", "classseqan3_1_1alphabet__proxy.html#adebd91765854ff4777cd032508b3fb3a", null ],
+      [ "operator other_t", "classseqan3_1_1alphabet__proxy.html#a083ffcd04361646e494a2fe4352c21d4", null ],
+      [ "to_char", "classseqan3_1_1alphabet__proxy.html#aca6e753f182259677c257a503e9d8c2d", null ],
+      [ "to_phred", "classseqan3_1_1alphabet__proxy.html#aca988a6989349aa0e91ea605c0a288bb", null ],
+      [ "to_rank", "classseqan3_1_1alphabet__proxy.html#acf4e2cd223cc9b498d2b5b9459f0cce0", null ],
+      [ "operator!=", "classseqan3_1_1alphabet__proxy.html#a00b376dcb4dac8dd168b37e830154156", null ],
+      [ "operator!=", "classseqan3_1_1alphabet__proxy.html#a8e3636dc072967ef2668549475e8440c", null ],
+      [ "operator==", "classseqan3_1_1alphabet__proxy.html#a979e0afa8671aeab96411480d16667d7", null ],
+      [ "operator==", "classseqan3_1_1alphabet__proxy.html#a8f74b5e246c0bb5c009fb419ced611e1", null ]
+    ] ],
+    [ "std::hash< alphabet_t >", "structstd_1_1hash_3_01alphabet__t_01_4.html", [
+      [ "operator()", "structstd_1_1hash_3_01alphabet__t_01_4.html#a71cc78e9e1652f0a8b92a70726775b57", null ]
+    ] ],
+    [ "seqan3::invalid_char_assignment", "structseqan3_1_1invalid__char__assignment.html", [
+      [ "invalid_char_assignment", "structseqan3_1_1invalid__char__assignment.html#a746aa6b3eb91cf599981621b7cc2fe47", null ],
+      [ "invalid_char_assignment", "structseqan3_1_1invalid__char__assignment.html#a3a7f0c699aa7842352f96842b0d39e9a", null ],
+      [ "invalid_char_assignment", "structseqan3_1_1invalid__char__assignment.html#a4a3a795bc566837fb73830daa164c80f", null ]
+    ] ],
+    [ "semialphabet", "interfaceseqan3_1_1semialphabet.html", null ],
+    [ "writable_alphabet", "interfaceseqan3_1_1writable__alphabet.html", null ],
+    [ "writable_semialphabet", "interfaceseqan3_1_1writable__semialphabet.html", null ],
+    [ "seqan3::alphabet_char_t", "group__alphabet.html#ga8672f016bc06fa779869e8f56079a907", null ],
+    [ "seqan3::alphabet_rank_t", "group__alphabet.html#ga553a1ffc22a1e6fbc8bcd81bdefac630", null ],
+    [ "seqan3::alphabet_size", "group__alphabet.html#ga63b279936278b5602952fa131b9bc735", null ],
+    [ "seqan3::assign_char_strictly_to", "group__alphabet.html#gad25db2db14e693016868e71510fa2a76", null ],
+    [ "seqan3::assign_char_to", "group__alphabet.html#ga0e5822fe4301e4e613517d32e424f932", null ],
+    [ "seqan3::assign_rank_to", "group__alphabet.html#ga84b840bfc3cd8c16a247136cb72e4e97", null ],
+    [ "seqan3::char_is_valid_for", "group__alphabet.html#gaaa71ffee513e1d9e2e5354d5bbabefe0", null ],
+    [ "seqan3::to_char", "group__alphabet.html#ga5125af9381eee5ae163c8549eadb5482", null ],
+    [ "seqan3::to_rank", "group__alphabet.html#gaf11827b5e12bd9efae4578551db612df", null ]
+];

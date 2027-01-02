@@ -1,0 +1,25 @@
+var classseqan3_1_1detail_1_1policy__affine__gap__recursion =
+[
+    [ "affine_cell_type", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a5a3ab70e46a777f93a8a934e2faedee3", null ],
+    [ "affine_score_tuple_t", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ad445cf552d8253aa0f65e519d80022b6", null ],
+    [ "original_score_type", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ab34c1c80db8b69d2eae4bf07cafc3e60", null ],
+    [ "score_type", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a7adf095a7a3d95524625c521620dd88b", null ],
+    [ "traits_type", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#aeed639d8da18b3c9a364236301fbd1c4", null ],
+    [ "policy_affine_gap_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a6af7ea707ccd81ba06ef2240be996355", null ],
+    [ "policy_affine_gap_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ae1c8277fa9d94d1bd7d7974ebee3ca9e", null ],
+    [ "policy_affine_gap_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a56b2296495834e28c170fec5255a580d", null ],
+    [ "~policy_affine_gap_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a52b076b082280806a3d4b8b35944ee62", null ],
+    [ "policy_affine_gap_recursion", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ae5343201035d3589c0b56e5dab026876", null ],
+    [ "compute_inner_cell", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a17a1a8a62abb148a6316894d8502c185", null ],
+    [ "initialise_first_column_cell", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ae26be6a2b9d84efb4d5f7bdd9dbea7c2", null ],
+    [ "initialise_first_row_cell", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a6f58125b9070576330632df18b866c25", null ],
+    [ "initialise_origin_cell", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a733f2c57483f4e5ff9e7c7d52c9050a4", null ],
+    [ "lowest_viable_score", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ac1570185f5d6ebbce477ecabf3dff073", null ],
+    [ "maybe_convert_to_simd", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#acec7ef949c6c6c72b86181c0c033a881", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#ac39b35ded8b052a4f962c0d08ac1e038", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a66401d51f8aba8ee33c7e62b710d6fe8", null ],
+    [ "first_column_is_free", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a962c942dda25974ea73830e8f29bf153", null ],
+    [ "first_row_is_free", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a5dea088f7c208fe61d8b0e685c920973", null ],
+    [ "gap_extension_score", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a772d90672dca2d38e36c8db62747c55e", null ],
+    [ "gap_open_score", "classseqan3_1_1detail_1_1policy__affine__gap__recursion.html#a8298c69f2b0bd1ff514118fbd3fbae29", null ]
+];

@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['basic_5fiterator_0',['basic_iterator',['../classseqan3_1_1detail_1_1two__dimensional__matrix_1_1basic__iterator.html#a7d75b0ad2bf90990fb68262ea85a8eba',1,'seqan3::detail::two_dimensional_matrix::basic_iterator::basic_iterator()'],['../classseqan3_1_1detail_1_1pairwise__combine__view_1_1basic__iterator.html#a7d75b0ad2bf90990fb68262ea85a8eba',1,'seqan3::detail::pairwise_combine_view::basic_iterator::basic_iterator()'],['../classseqan3_1_1detail_1_1single__pass__input__view.html#a7d75b0ad2bf90990fb68262ea85a8eba',1,'seqan3::detail::single_pass_input_view::basic_iterator'],['../classseqan3_1_1detail_1_1basic__iterator_3_01single__pass__input__view_3_01view__type_01_4_01_4.html#a7d75b0ad2bf90990fb68262ea85a8eba',1,'seqan3::detail::basic_iterator&lt; single_pass_input_view&lt; view_type &gt; &gt;::basic_iterator()']]]
+];

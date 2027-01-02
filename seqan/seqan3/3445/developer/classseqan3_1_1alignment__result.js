@@ -1,0 +1,28 @@
+var classseqan3_1_1alignment__result =
+[
+    [ "alignment_t", "classseqan3_1_1alignment__result.html#af797f93cac20a1f68eaa2c87af098f75", null ],
+    [ "begin_positions_t", "classseqan3_1_1alignment__result.html#af96c83928627dc26dc8376d6b75902ea", null ],
+    [ "end_positions_t", "classseqan3_1_1alignment__result.html#abb8479a282cd779b8c6241aefb18bdca", null ],
+    [ "score_t", "classseqan3_1_1alignment__result.html#ab16c3f789c52fe1bb22e175e2aab1471", null ],
+    [ "sequence1_id_t", "classseqan3_1_1alignment__result.html#a383c0b7c9becab26f0b6236fccf4b122", null ],
+    [ "sequence2_id_t", "classseqan3_1_1alignment__result.html#a79abde8b55c9823ee6d7b395067db7a6", null ],
+    [ "alignment_result", "classseqan3_1_1alignment__result.html#aeaf9beba81000ac9fecf98a8fe747dc4", null ],
+    [ "alignment_result", "classseqan3_1_1alignment__result.html#aa5a953e5696c58adb31af0ad0e749fa3", null ],
+    [ "alignment_result", "classseqan3_1_1alignment__result.html#a776eeef5b9824927bc885fd95d27729a", null ],
+    [ "alignment_result", "classseqan3_1_1alignment__result.html#aed739b93dde87d7bb9fe9ca4a1efee0c", null ],
+    [ "~alignment_result", "classseqan3_1_1alignment__result.html#a9b518714c1b97b0264fdb5246a2b08cb", null ],
+    [ "alignment", "classseqan3_1_1alignment__result.html#a9456c0081f0edfc3012d9bd7da62578b", null ],
+    [ "operator=", "classseqan3_1_1alignment__result.html#a207dce51ce652117660fded220945a69", null ],
+    [ "operator=", "classseqan3_1_1alignment__result.html#a321ba09bd5f566c7cfbc4448e51bcb04", null ],
+    [ "score", "classseqan3_1_1alignment__result.html#a9c58ae47bec7d6514db3d0a891006e0c", null ],
+    [ "score_matrix", "classseqan3_1_1alignment__result.html#acf90110d63f23cb7a451c3c797cfd945", null ],
+    [ "sequence1_begin_position", "classseqan3_1_1alignment__result.html#a6f33588c817b822d0ebe7068d3072b6c", null ],
+    [ "sequence1_end_position", "classseqan3_1_1alignment__result.html#aa46c287df0ea7f9e18759595e6c10b92", null ],
+    [ "sequence1_id", "classseqan3_1_1alignment__result.html#a5c1695571b05f410ff5acdedddc4ec5f", null ],
+    [ "sequence2_begin_position", "classseqan3_1_1alignment__result.html#a97361fc44a9bfaeaa1d6227350925624", null ],
+    [ "sequence2_end_position", "classseqan3_1_1alignment__result.html#a6b038224b33c17c58dd63436fe956351", null ],
+    [ "sequence2_id", "classseqan3_1_1alignment__result.html#a1f4d5939f1ceb163190cd475a07eb745", null ],
+    [ "trace_matrix", "classseqan3_1_1alignment__result.html#ade08032445872410c4f650faa7ad984c", null ],
+    [ "detail::policy_alignment_result_builder", "classseqan3_1_1alignment__result.html#a949aeacde120a440ee5819a160fbe0af", null ],
+    [ "data", "classseqan3_1_1alignment__result.html#a6a055e0b1e223abeb3c7ea76d2d12182", null ]
+];

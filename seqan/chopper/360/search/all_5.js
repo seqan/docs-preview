@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['fast_5flayout_0',['fast_layout',['../structchopper_1_1configuration.html#ae0ddf956d653ab492aee7d35377726a0',1,'chopper::configuration::fast_layout()'],['../namespacechopper_1_1layout.html#a89910d0bd7753ce58e5572e60834331f',1,'chopper::layout::fast_layout()']]],
+  ['fast_5flayout_2ecpp_1',['fast_layout.cpp',['../fast__layout_8cpp.html',1,'']]],
+  ['fast_5flayout_2ehpp_2',['fast_layout.hpp',['../fast__layout_8hpp.html',1,'']]],
+  ['fast_5flayout_5fcluster_2ehpp_3',['fast_layout_cluster.hpp',['../fast__layout__cluster_8hpp.html',1,'']]],
+  ['fast_5flayout_5ffind_5fbins_5fto_5fbe_5fsplit_2ehpp_4',['fast_layout_find_bins_to_be_split.hpp',['../fast__layout__find__bins__to__be__split_8hpp.html',1,'']]],
+  ['fast_5flayout_5frecursion_5',['fast_layout_recursion',['../namespacechopper_1_1layout.html#a67404efab3517bc202d4b331338d01ee',1,'chopper::layout']]],
+  ['filenames_6',['filenames',['../structchopper_1_1input__functor.html#a76f38d6d40d767e55259f6666ec0914c',1,'chopper::input_functor::filenames()'],['../structchopper_1_1sketch_1_1sketch__file.html#a97d75a43cf00ff6a9d498b70dfeecb42',1,'chopper::sketch::sketch_file::filenames()']]],
+  ['finalize_7',['finalize',['../classchopper_1_1layout_1_1hibf__statistics.html#abb1c4421b2fe7aaedbb6b93a72f1589d',1,'chopper::layout::hibf_statistics']]],
+  ['find_5fbest_5fpartition_8',['find_best_partition',['../namespacechopper_1_1layout.html#a991a4a91a6b7c004e85bf1beefdbe521',1,'chopper::layout']]],
+  ['find_5fbest_5ftechnical_5fbin_9',['find_best_technical_bin',['../namespacechopper_1_1layout.html#a6a577a41f55d419f4090054b23e6ff2b',1,'chopper::layout']]],
+  ['find_5fbest_5ftechnical_5fbin_5falgorithm_5ftimer_10',['find_best_technical_bin_algorithm_timer',['../structchopper_1_1configuration.html#a9c7275d50d5236d2e17022d3a2c34b9f',1,'chopper::configuration']]],
+  ['find_5fbins_5fto_5fbe_5fsplit_11',['find_bins_to_be_split',['../namespacechopper_1_1layout.html#a76ea070e0fcee3e490e6506077f71059',1,'chopper::layout']]],
+  ['find_5fclosest_5ffpr_12',['find_closest_fpr',['../classchopper_1_1layout_1_1ibf__query__cost.html#a69c5ca3a0ed77184d2c85156e9099659',1,'chopper::layout::ibf_query_cost']]],
+  ['folded_13',['folded',['../namespacechopper.html#a940d10be221ae21cc2cd652d59218e3ea5e709f91a78b44b33ccb5233b8b505b3',1,'chopper']]],
+  ['force_5fall_5fbinnings_14',['force_all_binnings',['../structchopper_1_1configuration.html#aadc0b6fbe96266ba5632f29a3e808a7b',1,'chopper::configuration']]],
+  ['fp_5fcorrection_15',['fp_correction',['../classchopper_1_1layout_1_1hibf__statistics.html#a9af7672892181318b71d025209633331',1,'chopper::layout::hibf_statistics']]]
+];

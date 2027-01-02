@@ -1,0 +1,27 @@
+var classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator =
+[
+    [ "base_t", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a4e159c1e8e1c09dbe476d6fca400daf5", null ],
+    [ "difference_type", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#af623c1450a3fc694a250dc06f9d56890", null ],
+    [ "iterator_category", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#ace4e0202b56a3e1c8ae1e5a67ca5e845", null ],
+    [ "pointer", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a373c35f18e03b6bfeb2941934dcd0604", null ],
+    [ "reference", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a25513fdce5b5909e0ff123de3fe74de1", null ],
+    [ "underlying_iterator_t", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a3416eb69f5c7f26fc7baa031ac89f74d", null ],
+    [ "underlying_sentinel_t", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a099a80da70a19e6f820097fbcf7f14e5", null ],
+    [ "value_type", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#aa72d2b1b129ea443e9fe06716a82c79d", null ],
+    [ "basic_consume_iterator", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#acb39c36d1035e6a4644a575623874f31", null ],
+    [ "basic_consume_iterator", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a5145de5ac14f3cb01ae4a35a08d9fc39", null ],
+    [ "basic_consume_iterator", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a7a7718930a922d06dc458d96001c9c99", null ],
+    [ "~basic_consume_iterator", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a1ca9848181bc094c0f63bae42e2d01e4", null ],
+    [ "basic_consume_iterator", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a5b9d7a37ff8f8d18d62e6a81b002fcf9", null ],
+    [ "operator!=", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#ac0884b063d9b1c8e32163d089f49eab9", null ],
+    [ "operator++", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#aefffc552e9e744229112ecf884685d38", null ],
+    [ "operator++", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#ac9eedf0eee286db36cd9ada99c94426f", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a5a3446ce56cbd59fcb1b85d554f4226d", null ],
+    [ "operator=", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a491d0a9e7b6027c7fdc3db2968666996", null ],
+    [ "operator==", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a998f9cc538e14b4a544b0aa6fc6a9e5b", null ],
+    [ "operator!=", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a9eec4720d6a609f9463cbd2df1e9d71b", null ],
+    [ "operator==", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#aad507222cbd712f4755ce5859b33912a", null ],
+    [ "at_end_gracefully", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a6f458bdf56115cb9763e5e14d6b2b7b3", null ],
+    [ "fun", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#a736392c9716ebc9d3001871dacabc579", null ],
+    [ "underlying_sentinel", "classseqan3_1_1detail_1_1view__take__until_1_1basic__consume__iterator.html#aefc4935d55575e0f64aca43677edbd54", null ]
+];

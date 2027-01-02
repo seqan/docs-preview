@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['main_0',['main',['../chopper_8cpp.html#abf9e6b7e6f15df4b525a2e7705ba3089',1,'main(int argc, char const *argv[]):&#160;chopper.cpp'],['../display__layout_8cpp.html#abf9e6b7e6f15df4b525a2e7705ba3089',1,'main(int argc, char const *argv[]):&#160;display_layout.cpp'],['../measure__hyperloglog_8cpp.html#abf9e6b7e6f15df4b525a2e7705ba3089',1,'main(int argc, char const *argv[]):&#160;measure_hyperloglog.cpp']]],
+  ['max_5felements_1',['max_elements',['../structibf__stats.html#ac7cb1a8e04b5d7217ecdb8a5b6680ad4',1,'ibf_stats::max_elements()'],['../structper__level__stats.html#a381c5b9d5cb8839d6e0a9590ddb66f1b',1,'per_level_stats::max_elements()']]],
+  ['max_5fsplit_5ftb_5fspan_2',['max_split_tb_span',['../structchopper_1_1layout_1_1hibf__statistics_1_1level__summary.html#a537b6bf06e32c05ed16cb0eb7641fb05',1,'chopper::layout::hibf_statistics::level_summary']]],
+  ['max_5fubs_5fin_5fmerged_3',['max_ubs_in_merged',['../structchopper_1_1layout_1_1hibf__statistics_1_1level__summary.html#a742b53eefd7dbad664b1ddeea3c574ba',1,'chopper::layout::hibf_statistics::level_summary']]],
+  ['maximum_5ft_5fmax_4',['maximum_t_max',['../classchopper_1_1layout_1_1ibf__query__cost.html#a532b544a0ff548d4f5b386866734977f',1,'chopper::layout::ibf_query_cost']]],
+  ['measure_5fhyperloglog_2ecpp_5',['measure_hyperloglog.cpp',['../measure__hyperloglog_8cpp.html',1,'']]],
+  ['merged_6',['merged',['../classchopper_1_1layout_1_1hibf__statistics.html#a6654ad0a7db908ffa72445bd7cb8791bad33b2d33223e1272c8bbe02180876e6f',1,'chopper::layout::hibf_statistics']]],
+  ['merged_5ffpr_5fcorrection_5ffactor_7',['merged_fpr_correction_factor',['../classchopper_1_1layout_1_1hibf__statistics.html#a86d72d534f763e8417d9886309830817',1,'chopper::layout::hibf_statistics']]],
+  ['meta_5fchopper_5fconfig_5fend_8',['meta_chopper_config_end',['../namespacechopper_1_1prefix.html#a515deb159e7dfbc1ad0c2219bdc5b9a9',1,'chopper::prefix']]],
+  ['meta_5fchopper_5fconfig_5fstart_9',['meta_chopper_config_start',['../namespacechopper_1_1prefix.html#adc81bcaa043f52aae60291e50271063f',1,'chopper::prefix']]],
+  ['meta_5fchopper_5fuser_5fbins_5fend_10',['meta_chopper_user_bins_end',['../namespacechopper_1_1prefix.html#a922ddef14bca8578880e381e7e972300',1,'chopper::prefix']]],
+  ['meta_5fchopper_5fuser_5fbins_5fstart_11',['meta_chopper_user_bins_start',['../namespacechopper_1_1prefix.html#a5977dce07834f84bb4e0c3dc14d7d588',1,'chopper::prefix']]],
+  ['minhash_5fsketches_12',['minHash_sketches',['../structchopper_1_1sketch_1_1sketch__file.html#a3fd10c79f37bb530267ec590ab38233b',1,'chopper::sketch::sketch_file']]],
+  ['most_5fdistant_5flsh_5fpartitioning_13',['most_distant_LSH_partitioning',['../namespacechopper_1_1layout.html#a87770941d612b08871185cf673c3591a',1,'chopper::layout']]],
+  ['move_5fpart_5fto_14',['move_part_to',['../structchopper_1_1layout_1_1_cluster.html#a33afb7658b81b3dfec063c9ef85f18e7',1,'chopper::layout::Cluster']]],
+  ['move_5fto_15',['move_to',['../structchopper_1_1layout_1_1_multi_cluster.html#a400d9642509c6ac711f72369bf5963e3',1,'chopper::layout::MultiCluster::move_to()'],['../structchopper_1_1layout_1_1_cluster.html#a2224a0a2f2dd5c1cf437c8b3c26157d6',1,'chopper::layout::Cluster::move_to()']]],
+  ['moved_5fid_16',['moved_id',['../structchopper_1_1layout_1_1_multi_cluster.html#ab86203e7f87040688217e77ecc85ece1',1,'chopper::layout::MultiCluster::moved_id()'],['../structchopper_1_1layout_1_1_cluster.html#a117f5c541b05a3dd57a7d17d1f9f0ee9',1,'chopper::layout::Cluster::moved_id()']]],
+  ['moved_5fto_5fcluster_5fid_17',['moved_to_cluster_id',['../structchopper_1_1layout_1_1_multi_cluster.html#aed006dd0cf81bfa5e82ad75c7d096d28',1,'chopper::layout::MultiCluster::moved_to_cluster_id()'],['../structchopper_1_1layout_1_1_cluster.html#af1abaaf32ebd559e916020674559bc2e',1,'chopper::layout::Cluster::moved_to_cluster_id()']]],
+  ['multi_5fcluster_2ehpp_18',['multi_cluster.hpp',['../multi__cluster_8hpp.html',1,'']]],
+  ['multicluster_19',['MultiCluster',['../structchopper_1_1layout_1_1_multi_cluster.html',1,'chopper::layout::MultiCluster'],['../structchopper_1_1layout_1_1_multi_cluster.html#afc5e54dee2a3a9185c946fba7a743ad4',1,'chopper::layout::MultiCluster::MultiCluster(Cluster const &amp;clust)'],['../structchopper_1_1layout_1_1_multi_cluster.html#a10f8e77e9499ada53c58c9bcc96ab787',1,'chopper::layout::MultiCluster::MultiCluster(MultiCluster &amp;&amp;)=default'],['../structchopper_1_1layout_1_1_multi_cluster.html#ad5ca38e6d201911f3b9751c1f51fc079',1,'chopper::layout::MultiCluster::MultiCluster(MultiCluster const &amp;)=default'],['../structchopper_1_1layout_1_1_multi_cluster.html#a8045959881ec7f00c1dfe3db9a69f4ef',1,'chopper::layout::MultiCluster::MultiCluster()=default']]]
+];

@@ -1,0 +1,4 @@
+var structseqan3_1_1detail_1_1transfer__template__vargs__onto_3_01source__template_3_01source__varg_084abb594f4b7459caf9f10fbf863788 =
+[
+    [ "type", "structseqan3_1_1detail_1_1transfer__template__vargs__onto_3_01source__template_3_01source__varg_084abb594f4b7459caf9f10fbf863788.html#aa952aa17a07e978767bca1551ed8d1c7", null ]
+];

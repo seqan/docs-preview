@@ -1,0 +1,4 @@
+var structseqan3_1_1detail_1_1transfer__template__args__onto_3_01source__template_3_01source__arg__t0fdbd4c881f8816b17bf031986f308d4 =
+[
+    [ "type", "structseqan3_1_1detail_1_1transfer__template__args__onto_3_01source__template_3_01source__arg__t0fdbd4c881f8816b17bf031986f308d4.html#a190374e8d2bf346d28a076cee74b8b46", null ]
+];
